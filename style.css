@@ -1,0 +1,213 @@
+.home-body {
+  background-color: #F1F1F1;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.login-body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("img/car-wash-bg4.jpg") center/cover no-repeat;
+}
+
+.bg-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 360px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+  color: white;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.container h1 {
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.tbox {
+  width: 100%;
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(5px);
+}
+
+.tbox input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  text-align: center;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #42d4f5;
+  color: white;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  background: #2bb3d6;
+}
+
+.b1, .b2 {
+  display: block;
+  margin-top: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.nav-main {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  background: white;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+}
+
+.nav-main ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-main ul li a {
+  text-decoration: none;
+  color: black;
+}
+
+.nav-sidebar {
+  position: fixed;
+  left: 0;
+  top: 60px;
+  width: 50px;
+  height: calc(100vh - 60px);
+  background: #1b1b1b;
+  transition: 0.4s;
+  overflow: hidden;
+}
+
+.nav-sidebar.open {
+  width: 272px;
+}
+
+.nav-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.nav-sidebar li {
+  line-height: 60px;
+}
+
+.nav-sidebar a,
+.nav-sidebar span {
+  color: white;
+  text-decoration: none;
+  padding-left: 10px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.nav-sidebar.open a,
+.nav-sidebar.open span {
+  opacity: 1;
+}
+
+.btn-toggle-nav {
+  width: 60px;
+  height: 60px;
+  background: url("img/menu.png") center/40% no-repeat;
+  cursor: pointer;
+}
+
+.btn-toggle-nav.rotated {
+  transform: rotate(90deg);
+  transition: 0.3s;
+}
+
+.logout-btn {
+  margin-left: auto;
+  margin-right: 20px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #ff4d4d;
+  color: white;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #d93636;
+}
+
+#loader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #ccc;
+  border-top: 5px solid #42d4f5;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
